@@ -36,7 +36,7 @@ async function handler(_req: Request): Promise<Response> {
   // ✅ 4️⃣ Construction du corps de la requête vers l’API Word2Vec
   const similarityRequestBody = JSON.stringify({
     word1: word,         // <--- ton mot saisi par l’utilisateur
-    word2: "supelec",    // <--- mot cible que tu compares
+    word2: "chien",    // <--- mot cible que tu compares
   });
 
   const requestOptions = {
